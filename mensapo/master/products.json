@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 26,
+  "dataVersion": 27,
   "products": [
     {
       "id": "49698626",
@@ -15985,6 +15985,34 @@
       "lastVerifiedAt": null,
       "steps": [],
       "note": "販売地域: 北海道"
+    },
+    {
+      "id": "4902881472968",
+      "janCode": "4902881472968",
+      "name": "ローソン きつねうどん",
+      "maker": "ローソン(製造: 明星食品)",
+      "kana": "ろーそん きつねうどん",
+      "genre": "うどん",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "スープの袋が麺の下に入っていることがあります。お湯を注ぐ前に全部取り出しておきましょう(目安 470ml)",
+      "lastVerifiedAt": "2026-11-29",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "item": "かやく",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "item": "かやく入り粉末スープ",
+          "text": "かやく入り粉末スープを入れてよく混ぜる"
+        }
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 27,
+  "dataVersion": 28,
   "products": [
     {
       "id": "49698626",
@@ -16011,6 +16011,27 @@
           "itemType": "powder",
           "item": "かやく入り粉末スープ",
           "text": "かやく入り粉末スープを入れてよく混ぜる"
+        }
+      ]
+    },
+    {
+      "id": "4901734063872",
+      "janCode": "4901734063872",
+      "name": "セブンプレミアム ねぎ味噌ラーメン",
+      "maker": "セブンプレミアム(製造: サンヨー食品)",
+      "kana": "せぶんぷれみあむ ねぎみそらーめん",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "仕上げの小袋はフタの上に付いています。お湯を注ぐ前に外しておきましょう(目安 410ml)",
+      "lastVerifiedAt": "2026-12-03",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "item": "仕上げの小袋",
+          "text": "仕上げの小袋を入れて、スープが溶け残らないようによく混ぜる"
         }
       ]
     }

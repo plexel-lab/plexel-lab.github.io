@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RallyLog — 9人制バレーボール 記録・分析アプリ</title>
-  <meta name="description" content="9人制バレーボール（ママさん・一般）専用の記録・分析アプリ。試合中はワンタップのクイック記録、ラリー単位の詳細入力、その場でボックススコアとコースチャート。チームで共有できる。iPhone / iPad 対応。">
+  <meta name="description" content="9人制バレーボール（ママさん・一般）専用の記録・分析アプリ。試合中はワンタップのクイック記録、ラリー単位の詳細入力、その場でボックススコアとコースチャート。チームで共有でき、Android・パソコンからもWeb版で閲覧できる。iPhone / iPad 対応。">
 
   <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website">
@@ -141,7 +141,7 @@
     @media (max-width: 620px) { .phone.left, .phone.right { display: none; } .phone.center { width: 62vw; } }
 
     /* screenshot strip (secondary) */
-    .shots-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; }
+    .shots-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; }
     .shots-strip figure { margin: 0; }
     .shots-strip img { width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--stroke); box-shadow: 0 14px 34px rgba(0,0,0,.4); display: block; }
     .shots-strip figcaption { color: var(--sub); font-size: .82rem; text-align: center; margin-top: .5rem; }
@@ -251,7 +251,7 @@
       <a class="store-btn" href="https://apps.apple.com/app/id6785764857"> App Store でダウンロード</a>
       <a class="ghost-btn" href="#features">特徴を見る</a>
     </div>
-    <p class="note">iPhone 対応 ・ 記録や分析は無料 ・ オフラインでも記録できる</p>
+    <p class="note">iPhone 対応 ・ Android・パソコンはWeb版で閲覧 ・ 記録や分析は無料 ・ オフラインでも記録できる</p>
 
     <div class="gallery wrap reveal">
       <div class="phone left"><img src="shots/03_quick.jpg" alt="ワンタップで得点を記録（クイック記録）" width="645" height="1398" loading="lazy"></div>
@@ -289,7 +289,8 @@
         <li class="reveal"><img class="fhead" src="features/score.jpg" alt="ボックススコア" width="720" height="405" loading="lazy"><h3>リアルタイム ボックススコア</h3><span>サーブ効果率・レセプションA率・アタック決定率・ブロックポイントを、チーム・選手別・セット別にその場で集計。</span></li>
         <li class="reveal"><img class="fhead" src="features/progress.jpg" alt="得点経過のスコアシート" width="720" height="405" loading="lazy"><h3>得点経過</h3><span>紙のスコアシートのように、得点の流れとサーブ権の移り変わりを時系列で表示。タイムアウトのタイミングもひと目でわかる。</span></li>
         <li class="reveal"><img class="fhead" src="features/awards.jpg" alt="アワード" width="720" height="405" loading="lazy"><h3>アワード自動選出</h3><span>サーブ賞・レセプション賞・スパイク賞などをスタッツから自動で選出。表彰カードにしてチームに共有できる。</span></li>
-        <li class="reveal"><img class="fhead" src="features/team.jpg" alt="チームコードでの招待（イメージ）" width="720" height="405" loading="lazy"><h3>チーム共有</h3><span>チームコードでメンバーを招待。記録した試合は自動でクラウド保存され、チーム全員のスマホで見られる。</span></li>
+        <li class="reveal"><img class="fhead" src="features/team.jpg" alt="チームコードでの招待（イメージ）" width="720" height="405" loading="lazy"><h3>チーム共有</h3><span>招待ボタンから、役割（スタッフ・選手・観戦）を選んでLINE・QRコードなどで招待。記録した試合は自動でクラウド保存され、チーム全員で見られる。入力が終わったら、メンバーのスマホに通知でお知らせもできる。</span></li>
+        <li class="reveal"><img class="fhead" src="features/web.jpg" alt="ブラウザで見るWeb版" width="720" height="405" loading="lazy"><h3>Web版（Android・パソコン）</h3><span>iPhone以外のメンバーも、ブラウザから <a href="https://rallylog-view.web.app/" target="_blank" rel="noopener" style="color:var(--accent2)">rallylog-view.web.app</a> でチームの試合・スコア・得点経過・ボックススコア・マイスタッツを見られる（閲覧専用）。招待のメッセージにもリンクが付く。</span></li>
         <li class="reveal"><img class="fhead" src="features/growth.jpg" alt="成長グラフ（イメージ）" width="720" height="405" loading="lazy"><h3>マイスタッツ & 成長分析</h3><span>自分の背番号を登録すれば、直近の成績も通算も成長グラフもすぐ手元に。試合をまたいだ推移でチームの成長が見える。</span></li>
         <li class="reveal"><img class="fhead" src="features/supporter.jpg" alt="ライブ観戦の画面" width="720" height="405" loading="lazy"><h3>サポーター（ライブ観戦）</h3><span>観戦コードで家族や控え選手を「観戦のみ」で招待。会場に来られなくても、スコアとサーブ順をリアルタイムで見て応援できる。記録や分析には関われないので安心。</span></li>
       </ul>
@@ -308,6 +309,7 @@
         <figure><img src="shots/05_progress.jpg" alt="得点経過" width="645" height="1398" loading="lazy"><figcaption>得点経過</figcaption></figure>
         <figure><img src="shots/06_chart.jpg" alt="コースチャート" width="645" height="1398" loading="lazy"><figcaption>コースチャート</figcaption></figure>
         <figure><img src="shots/07_awards.jpg" alt="アワード" width="645" height="1398" loading="lazy"><figcaption>アワード</figcaption></figure>
+        <figure><img src="shots/08_web.jpg" alt="Web版（ブラウザで閲覧）" width="645" height="1398" loading="lazy"><figcaption>Web版（ブラウザ）</figcaption></figure>
       </div>
     </section>
 
@@ -335,7 +337,7 @@
       <div class="cta-band reveal">
         <h2>記録係の1人の頑張りを、チーム全員の力に。</h2>
         <a class="store-btn" href="https://apps.apple.com/app/id6785764857"> App Store でダウンロード</a>
-        <p class="note">iPhone 対応 ・ 記録や分析は無料 ・ PDF・CSV出力は Pro（月額300円）</p>
+        <p class="note">iPhone 対応 ・ Android・パソコンはWeb版で閲覧 ・ 記録や分析は無料 ・ PDF・CSV出力は Pro（月額300円）</p>
       </div>
     </section>
 

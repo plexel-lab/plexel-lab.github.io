@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 30,
+  "dataVersion": 31,
   "products": [
     {
       "id": "49698626",
@@ -11435,12 +11435,12 @@
       "janCode": "4903088018997",
       "name": "ニュータッチ 凄麺 うどんの逸品 純豆腐チゲうどん",
       "maker": "ヤマダイ",
+      "kana": "にゅーたっち すごめん うどんのいっぴん すんどぅぶちげうどん",
       "genre": "うどん",
       "waitTimeSec": 300,
       "needsDraining": false,
-      "kana": "にゅーたっち すごめん うどんのいっぴん すんどぅぶちげうどん",
-      "note": "液体スープは後入れ(待ち時間中にフタの上で温めておく)。後入れかやくは仕上げ。辛口",
-      "lastVerifiedAt": null,
+      "note": "液体スープはフタの上で温め、麺をほぐしてから後入れ小袋を加えます(目安 430ml)",
+      "lastVerifiedAt": "2026-12-13",
       "steps": [
         {
           "phase": "pre",
@@ -11452,13 +11452,13 @@
           "phase": "post",
           "order": 0,
           "itemType": "liquid",
-          "text": "液体スープを入れてよく混ぜる",
+          "text": "液体スープを入れて混ぜる",
           "item": "液体スープ"
         },
         {
           "phase": "post",
           "order": 1,
-          "itemType": "topping",
+          "itemType": "kayaku",
           "text": "後入れかやくをのせる",
           "item": "後入れかやく"
         }
@@ -16114,6 +16114,636 @@
           "itemType": "topping",
           "text": "七味はお好みで食べる直前にかける",
           "item": "七味"
+        }
+      ]
+    },
+    {
+      "id": "4901734064039",
+      "janCode": "4901734064039",
+      "name": "ローソン サッポロ一番 札幌ラーメンみそ吟監修 味噌バター風コーンラーメン",
+      "maker": "ローソン(製造: サンヨー食品)",
+      "kana": "ろーそん さっぽろいちばん さっぽろらーめんみそぎんかんしゅう みそばたーふうこーんらーめん",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "コーンがたっぷり入っています。仕上げの小袋は待ち時間のあとに入れます(目安 410ml)",
+      "lastVerifiedAt": "2026-12-08",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "仕上げの小袋を入れて混ぜる",
+          "item": "仕上げの小袋"
+        }
+      ]
+    },
+    {
+      "id": "4901677193940",
+      "janCode": "4901677193940",
+      "name": "寿がきや食品 赤から監修カップ赤から麻辣湯麺",
+      "maker": "寿がきや食品",
+      "kana": "すがきやしょくひん あかからかんしゅうかっぷあかからまーらーたんめん",
+      "genre": "ラーメン(その他)",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "液体スープはフタの上で温め、待ち時間後に加えてよく混ぜます(目安 410ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやく入スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4902881480611",
+      "janCode": "4902881480611",
+      "name": "セブンプレミアム 枝豆と鮭のクリームうどん",
+      "maker": "セブンプレミアム(製造: 明星食品)",
+      "kana": "せぶんぷれみあむ えだまめとさけのくりーむうどん",
+      "genre": "うどん",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "お湯はゆっくり注ぎ、待ち時間後に底までよく混ぜます(目安 280ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": []
+    },
+    {
+      "id": "4901071410759",
+      "janCode": "4901071410759",
+      "name": "エースコック 麺がうまい味噌らぁ麺大盛り",
+      "maker": "エースコック",
+      "kana": "えーすこっく めんがうまいみそらぁめんおおもり",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "液体スープは先に取り出しておき、待ち時間後に加えて底から混ぜます(目安 430ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901990385190",
+      "janCode": "4901990385190",
+      "name": "東洋水産 マルちゃん正麺カップ韓国風海鮮ちゃんぽん辛口",
+      "maker": "東洋水産",
+      "kana": "とうようすいさん まるちゃんせいめんかっぷかんこくふうかいせんちゃんぽんからくち",
+      "genre": "ちゃんぽん",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "待ち時間後に粉末と液体の両スープを加え、溶け残らないよう混ぜます(目安 410ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れて混ぜる",
+          "item": "粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4902881572866",
+      "janCode": "4902881572866",
+      "name": "ローソン きつねうどん50%増量",
+      "maker": "ローソン(製造: 明星食品)",
+      "kana": "ろーそん きつねうどんごじゅっぱーせんとぞうりょう",
+      "genre": "うどん",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "粉末スープは食べる直前に加え、底までよく混ぜます(目安 470ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "かやく入り粉末スープを入れて混ぜる",
+          "item": "かやく入り粉末スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901773103768",
+      "janCode": "4901773103768",
+      "name": "サンポー食品 コク味噌焼豚ラーメン",
+      "maker": "サンポー食品",
+      "kana": "さんぽーしょくひん こくみそやきぶたらーめん",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "調味油は仕上げに加えます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "pre",
+          "order": 1,
+          "itemType": "other",
+          "text": "焼豚を入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "oil",
+          "text": "調味油を入れて混ぜる",
+          "item": "調味油"
+        }
+      ]
+    },
+    {
+      "id": "4901071411015",
+      "janCode": "4901071411015",
+      "name": "セブンプレミアム スーパーカップ超大盛りもやしみそラーメン",
+      "maker": "セブンプレミアム(製造: エースコック)",
+      "kana": "せぶんぷれみあむ すーぱーかっぷちょうおおもりもやしみそらーめん",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "小袋が麺の下にある場合があるので先に取り出します。待ち時間後に液体スープを加えて混ぜます(目安 650ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "pre",
+          "order": 1,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901677193834",
+      "janCode": "4901677193834",
+      "name": "寿がきや 麺処井の庄監修 辛めの辛め辛辛魚らーめん",
+      "maker": "寿がきや食品",
+      "kana": "すがきや めんどころいのしょうかんしゅうからめのからめからからうおらーめん",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "後入れ粉末は辛さ調整用で、入れる量で辛さを加減できます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやく入りスープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "後入れ粉末スープを好みの辛さになるまで入れる",
+          "item": "後入れ粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901990384988",
+      "janCode": "4901990384988",
+      "name": "ファミリーマート NIBOSHIMANIA監修 かけ濃厚煮干そば",
+      "maker": "ファミリーマート(製造: 東洋水産)",
+      "kana": "ふぁみりーまーと にぼしまにあかけのうこうにぼしそば",
+      "genre": "ラーメン(その他)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "液体スープはフタの上で温めておき、食べる直前に加えます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901990384711",
+      "janCode": "4901990384711",
+      "name": "ファミマル QRamen かけ醤油らぁ麺",
+      "maker": "ファミマル(製造: 東洋水産)",
+      "kana": "ふぁみまる きゅーらーめんかけしょうゆらぁめん",
+      "genre": "ラーメン(しょうゆ)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "液体スープと特製油はフタの上で温めておき、食べる直前に加えます(目安 460ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "oil",
+          "text": "特製油を入れて混ぜる",
+          "item": "特製油"
+        }
+      ]
+    },
+    {
+      "id": "4902105296578",
+      "janCode": "4902105296578",
+      "name": "日清 カップヌードル ブラックペッパークラブ",
+      "maker": "日清食品",
+      "kana": "にっしん かっぷぬーどるぶらっくぺっぱーくらぶ",
+      "genre": "ラーメン(シーフード)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "オイルの袋を先に取り出しておき、待ち時間後に加えて混ぜます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "oil",
+          "text": "バターフレーバードオイルを入れて混ぜる",
+          "item": "バターフレーバードオイル"
+        }
+      ]
+    },
+    {
+      "id": "4902105295595",
+      "janCode": "4902105295595",
+      "name": "日清 WAGYUMAFIA ULTRAラ王 WAGYU SEAFOOD FLAVOR",
+      "maker": "日清食品",
+      "kana": "にっしん わぎゅうまふぃあうるとららおうわぎゅうしーふーどふれーばー",
+      "genre": "ラーメン(シーフード)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "調味オイルはフタの上で温め、粉末スープは食べる直前に加えます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れて混ぜる",
+          "item": "粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "oil",
+          "text": "調味オイルを入れて混ぜる",
+          "item": "調味オイル"
+        },
+        {
+          "phase": "post",
+          "order": 2,
+          "itemType": "other",
+          "text": "スパイシー柚子ペーストを入れて混ぜる",
+          "item": "スパイシー柚子ペースト"
+        }
+      ]
+    },
+    {
+      "id": "4901990384773",
+      "janCode": "4901990384773",
+      "name": "マルちゃん マルちゃん正麺 カップ 豚骨醤油",
+      "maker": "東洋水産",
+      "kana": "まるちゃん まるちゃんせいめんかっぷとんこつしょうゆ",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "液体スープはフタの上で温めておき、食べる直前に加えます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れて混ぜる",
+          "item": "粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901990384759",
+      "janCode": "4901990384759",
+      "name": "マルちゃん 辛い豚汁うどん",
+      "maker": "東洋水産",
+      "kana": "まるちゃん からいとんじるうどん",
+      "genre": "うどん",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "かやくを入れてお湯を注ぎ、待った後に粉末スープを混ぜます(目安 350ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れて混ぜる",
+          "item": "粉末スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901990384735",
+      "janCode": "4901990384735",
+      "name": "マルちゃん 汁なし黒い豚カレーうどん",
+      "maker": "東洋水産",
+      "kana": "まるちゃん しるなしくろいぶたかれーうどん",
+      "genre": "うどん",
+      "waitTimeSec": 300,
+      "needsDraining": true,
+      "note": "かやくを入れてお湯を注いで待ち、湯を切ってから2種のスープを絡めます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れて混ぜる",
+          "item": "粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901773103607",
+      "janCode": "4901773103607",
+      "name": "サンポー食品 激辛高菜豚骨ラーメン",
+      "maker": "サンポー食品",
+      "kana": "さんぽーしょくひん げきからたかなとんこつらーめん",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "粉末スープを入れてお湯を注ぎ、待った後に辛子高菜をのせます(目安 340ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "辛子高菜をのせる",
+          "item": "辛子高菜"
+        }
+      ]
+    },
+    {
+      "id": "4901071410711",
+      "janCode": "4901071410711",
+      "name": "エースコック スーパーカップ1.5倍 あばれ豚骨ラーメン",
+      "maker": "エースコック",
+      "kana": "えーすこっく すーぱーかっぷいってんごばいあばれとんこつらーめん",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 120,
+      "needsDraining": false,
+      "note": "かやく入り粉末スープを入れてお湯を注ぎ、待った後に調味油を加えます(目安 500ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "かやく入り粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "oil",
+          "text": "調味油を入れて混ぜる",
+          "item": "調味油"
+        }
+      ]
+    },
+    {
+      "id": "4901990384698",
+      "janCode": "4901990384698",
+      "name": "マルちゃん でかまる バリシャキ！辛もやし中華そば",
+      "maker": "東洋水産",
+      "kana": "まるちゃん でかまるばりしゃきからもやしちゅうかそば",
+      "genre": "ラーメン(しょうゆ)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "もやし調理品と粉末スープを入れてお湯を注ぎ、液体スープは蓋の上で温めてから加えます",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "other",
+          "text": "もやし調理品を入れる"
+        },
+        {
+          "phase": "pre",
+          "order": 1,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体スープを入れて混ぜる",
+          "item": "液体スープ"
+        }
+      ]
+    },
+    {
+      "id": "4901734063551",
+      "janCode": "4901734063551",
+      "name": "ファミマル ふくちゃんラーメン監修 スープにこだわった豚骨ラーメン",
+      "maker": "ファミマル(製造: サンヨー食品)",
+      "kana": "ふぁみまる ふくちゃんらーめんかんしゅうすーぷにこだわったとんこつらーめん",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "お湯を注いで待った後、食べる直前に4つの小袋をすべて加えます(目安 450ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "あと入れ液体スープを入れて混ぜる",
+          "item": "あと入れ液体スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "powder",
+          "text": "あと入れ粉末スープを入れて混ぜる",
+          "item": "あと入れ粉末スープ"
+        },
+        {
+          "phase": "post",
+          "order": 2,
+          "itemType": "oil",
+          "text": "あと入れ調味油を入れて混ぜる",
+          "item": "あと入れ調味油"
+        },
+        {
+          "phase": "post",
+          "order": 3,
+          "itemType": "kayaku",
+          "text": "あとのせかやくをのせる",
+          "item": "あとのせかやく"
+        }
+      ]
+    },
+    {
+      "id": "4901773103393",
+      "janCode": "4901773103393",
+      "name": "サンポー食品 我馬監修 赤うま豚骨ラーメン",
+      "maker": "サンポー食品",
+      "kana": "さんぽーしょくひん がばかんしゅうあかうまとんこつらーめん",
+      "genre": "ラーメン(豚骨)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "かやくと粉末スープを入れてお湯を注ぎ、待った後に調味ダレと調味油を加えます(目安 480ml)",
+      "lastVerifiedAt": "2026-12-13",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "kayaku",
+          "text": "かやくを入れる"
+        },
+        {
+          "phase": "pre",
+          "order": 1,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        },
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "調味ダレを入れて混ぜる",
+          "item": "調味ダレ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "oil",
+          "text": "調味油を入れて混ぜる",
+          "item": "調味油"
         }
       ]
     }

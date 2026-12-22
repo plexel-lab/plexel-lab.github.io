@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataVersion": 31,
+  "dataVersion": 32,
   "products": [
     {
       "id": "49698626",
@@ -16746,6 +16746,192 @@
           "item": "調味油"
         }
       ]
+    },
+    {
+      "id": "4901734063629",
+      "janCode": "4901734063629",
+      "name": "サッポロ一番 みそラーメン タテビッグ こんなに野菜も麺も!?",
+      "maker": "サンヨー食品",
+      "kana": "さっぽろいちばん みそらーめん たてびっぐ こんなにやさいもめんも",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "待ち時間後に仕上げの小袋を加え、よくかき混ぜます(目安 400ml)",
+      "lastVerifiedAt": "2026-12-14",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "仕上げの小袋を入れて混ぜる",
+          "item": "仕上げの小袋"
+        }
+      ]
+    },
+    {
+      "id": "4901990385213",
+      "janCode": "4901990385213",
+      "name": "マルちゃん 黄金色のたぬきつそば でか盛",
+      "maker": "東洋水産",
+      "kana": "まるちゃん おうごんいろのたぬきつそば でかもり",
+      "genre": "そば",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "粉末スープを入れてお湯を注ぎ、天ぷらは注いだ直後にのせます(目安 540ml)",
+      "lastVerifiedAt": "2026-12-14",
+      "steps": [
+        {
+          "phase": "pre",
+          "order": 0,
+          "itemType": "powder",
+          "text": "粉末スープを入れる"
+        }
+      ]
+    },
+    {
+      "id": "4902105296820",
+      "janCode": "4902105296820",
+      "name": "日清の最強どん兵衛 鴨だしそば",
+      "maker": "日清食品",
+      "kana": "にっしんのさいきょうどんべえ かもだしそば",
+      "genre": "そば",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "2袋ともフタの上で温め、待ち時間後に加えます(目安 410ml)",
+      "lastVerifiedAt": "2026-12-14",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "香ばし鴨だしを入れて混ぜる",
+          "item": "香ばし鴨だし"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "oil",
+          "text": "特製鴨オイルを入れて混ぜる",
+          "item": "特製鴨オイル"
+        }
+      ]
+    },
+    {
+      "id": "4902105299234",
+      "janCode": "4902105299234",
+      "name": "日清マ王 大魔王味噌 〜闇の激シビ辛〜",
+      "maker": "日清食品",
+      "kana": "にっしんまおう だいまおうみそ やみのげきしびから",
+      "genre": "ラーメン(みそ)",
+      "waitTimeSec": 300,
+      "needsDraining": false,
+      "note": "液体スープとオイルはフタの上で温め、4袋とも食べる直前に加えます(目安 420ml)",
+      "lastVerifiedAt": "2026-12-14",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "other",
+          "text": "魔王の辛味噌スープを入れて混ぜる",
+          "item": "魔王の辛味噌スープ"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "other",
+          "text": "邪悪とうま味噌パウダーを入れて混ぜる",
+          "item": "邪悪とうま味噌パウダー"
+        },
+        {
+          "phase": "post",
+          "order": 2,
+          "itemType": "other",
+          "text": "とりつくほどシビ辛パウダーを入れて混ぜる",
+          "item": "とりつくほどシビ辛パウダー"
+        },
+        {
+          "phase": "post",
+          "order": 3,
+          "itemType": "oil",
+          "text": "闇の黒マー油を入れて混ぜる",
+          "item": "闇の黒マー油"
+        }
+      ]
+    },
+    {
+      "id": "4902881472975",
+      "janCode": "4902881472975",
+      "name": "ローソン 爆脂 背徳油そば",
+      "maker": "ローソン(製造: 明星食品)",
+      "kana": "ろーそん ばくあぶら はいとくあぶらそば",
+      "genre": "油そば",
+      "waitTimeSec": 300,
+      "needsDraining": true,
+      "note": "液体ソースはフタの上で温め、湯切り後に液体ソースとふりかけを入れて混ぜます。食用油は加えません(目安 770ml)",
+      "lastVerifiedAt": "2026-12-14",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "liquid",
+          "text": "液体ソースを入れて混ぜる",
+          "item": "液体ソース"
+        },
+        {
+          "phase": "post",
+          "order": 1,
+          "itemType": "topping",
+          "text": "ふりかけをかける",
+          "item": "ふりかけ"
+        }
+      ]
+    },
+    {
+      "id": "4902105301869",
+      "janCode": "4902105301869",
+      "name": "日清食品 カップヌードル 明太クリーミーシーフード ビッグ",
+      "maker": "日清食品",
+      "kana": "にっしんしょくひん かっぷぬーどる めんたいくりーみーしーふーど びっぐ",
+      "genre": "ラーメン(シーフード)",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "小袋はありません。お湯を注いで3分待ち、よく混ぜて食べます(目安 340ml)",
+      "lastVerifiedAt": "2026-12-17",
+      "steps": []
+    },
+    {
+      "id": "4901990385008",
+      "janCode": "4901990385008",
+      "name": "セブンプレミアム ラー油肉そば",
+      "maker": "セブンプレミアム(製造: 東洋水産)",
+      "kana": "せぶんぷれみあむ らーゆにくそば",
+      "genre": "そば",
+      "waitTimeSec": 180,
+      "needsDraining": false,
+      "note": "特製油は先に取り外しておき、待ち時間後に加えてよく混ぜます(目安 320ml)",
+      "lastVerifiedAt": "2026-12-17",
+      "steps": [
+        {
+          "phase": "post",
+          "order": 0,
+          "itemType": "oil",
+          "text": "特製油を入れて混ぜる",
+          "item": "特製油"
+        }
+      ]
+    },
+    {
+      "id": "4902105299586",
+      "janCode": "4902105299586",
+      "name": "ファミマル 鰹だしが利いたカレーうどん",
+      "maker": "ファミマル(製造: 日清食品)",
+      "kana": "ふぁみまる かつおだしがきいたかれーうどん",
+      "genre": "うどん",
+      "waitTimeSec": 240,
+      "needsDraining": false,
+      "note": "小袋はありません。お湯を注いで4分待ち、よく混ぜて食べます。容器が熱くなるので注意し、電子レンジ調理はできません(目安 300ml)",
+      "lastVerifiedAt": "2026-12-17",
+      "steps": []
     }
   ]
 }
